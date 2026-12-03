@@ -1,6 +1,6 @@
 🧪 Social Simulation Lab
-
-Social Simulation Lab is a creative playground for experimenting with interface design, data realism, and immersive simulations. It explores how digital experiences can mimic or critique social media environments, blending visual choices, database authenticity, and optional AI augmentation.
+- beach gem trail, avec des fake/real blog/social media posts
+- Social Simulation Lab is a creative playground for experimenting with interface design, data realism, and immersive simulations. It explores how digital experiences can mimic or critique social media environments, blending visual choices, database authenticity, and optional AI augmentation.
 
     ⚠️ Note: This project is not entirely AI-generated. AI is used as a secondary tool to enhance ideas—not to replace human creativity.
 
